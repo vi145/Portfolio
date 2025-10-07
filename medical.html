@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medical Store Management | Vicky Ninja</title>
+  <style>
+    body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #25184b 0%, #0d2f48 100%);
+      min-height: 100vh; color: #f1f1f1; overflow-x: hidden;}
+    .ninja-accent { position: fixed; top: 0; left: 0; width: 100vw; height: 110px; z-index: 0;
+      background: linear-gradient(90deg,#f36520 10%, #ffb82e 60%, #2257be 100%);
+      clip-path: polygon(0 0, 100% 0, 100% 70%, 0 100%);
+      filter: blur(7px) opacity(0.87);
+      animation: accentGlow 5s infinite alternate;}
+    @keyframes accentGlow { 0% { filter: blur(7px) opacity(0.87);}
+      100% { filter: blur(16px) brightness(1.22);}
+    }
+    header { background: rgba(31,33,48,0.96); box-shadow: 0 8px 22px 0 #391f3ef3;
+      padding: 2.1rem 1rem 1.3rem 1rem; text-align: center;
+      border-bottom: 2.2px solid #f36520;
+      border-radius: 0 0 32px 32px / 0 0 23px 23px; position: relative; z-index: 2;}
+    h1 { margin-top: .2rem; font-size: 2.2rem; letter-spacing: 2px; color: #ffb82e;}
+    nav { margin: 1.2rem 0 2.3rem 0; text-align: center; z-index: 1;}
+    nav a { display: inline-block; margin: 0 1rem; padding: .58rem 1.6rem; border-radius: 2rem;
+      background: linear-gradient(95deg,#1f3960 60%,#f36520 100%);
+      color: #ffd; text-decoration: none; font-weight: 600; letter-spacing:0.5px;
+      box-shadow: 0 2px 12px #f3652046;
+      border: 1.5px solid #ffb82e; transition: background 0.20s, box-shadow 0.22s, color 0.2s;}
+    nav a:hover { background: #ffb82e; color: #2e2947;
+      box-shadow: 0 5px 13px #f36520; transform: scale(1.07);}
+    .container { max-width: 730px; margin: 2.6rem auto 2rem auto;
+      background: rgba(255,255,255,0.10); border-radius: 25px;
+      box-shadow: 0 18px 60px #0007, 0 0 4px #ffb82e44;
+      padding: 2.4rem 2rem; position: relative; border-top: 4px solid #ffb82e;
+      z-index: 2; overflow: hidden;}
+    .ninja-silhouette { position: absolute; bottom:18px; left:26px; width: 65px; height: 65px; opacity: 0.17; z-index: 0; pointer-events: none;}
+    .section-title { font-size: 1.23rem; text-transform:uppercase; color:#ffb82e; margin-top:1.7rem; font-weight: 700;}
+    h2 { color:#ffb82e; font-size:1.2rem; margin-top:2.1rem;}
+    ul { font-size: 1.15rem; color: #ffd; padding-left: 1.6rem;}
+    ul li { padding-bottom: .3rem;}
+    .credit { color: #ffb82e; text-align: center; font-size: 1.1rem;
+      margin: 2.2rem 0 0.7rem 0; font-weight: bold; letter-spacing: 0.6px;
+      text-shadow: 0 2px 12px #2224, 0 0px 1px #fff5;}
+    footer { text-align: center; margin: 2.8rem 0 0.9rem 0; color: #ffb82e; font-size: 1.09rem; z-index:2; position:relative;
+      font-family:'Segoe UI',Arial;}
+  </style>
+</head>
+<body>
+  <div class="ninja-accent"></div>
+  <header>
+    <h1>Medical Store Management</h1>
+    <p>Efficient pharmacy operations — with a ninja edge by VICKY KASHYAP.</p>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="medical.html">Medical Store Management</a>
+  </nav>
+  <div class="container">
+    <svg class="ninja-silhouette" viewBox="0 0 64 64" fill="#ffb82e"><ellipse cx="32" cy="46" rx="22" ry="9"/><circle cx="32" cy="24" r="14"/><ellipse cx="32" cy="38" rx="10" ry="10"/></svg>
+    
+    <div class="section-title">About This Project</div>
+    <p>
+      The <b>Medical Store Management System</b> is a Python-MySQL based software developed by VICKY KASHYAP as part of the AISSCE Informatics Practices curriculum at Angels Public School.<br>
+      Its goal: To streamline and automate inventory, sales, and billing in a pharmacy, empowering store managers and staff.
+    </p>
+    <div class="section-title">Main Features</div>
+    <ul>
+      <li><b>Medicine Management:</b> Add, update, restock or delete medicines; track expiry dates.</li>
+      <li><b>Billing Functionality:</b> Generate bills and maintain complete transactions for customers.</li>
+      <li><b>User-Friendly Interface:</b> Menu-driven, designed for ease of use in real medical store workflows.</li>
+      <li><b>Data Visualization:</b> Graphs of inventory for better stock insight (using Python's matplotlib).</li>
+      <li><b>Past Records:</b> Displays previous sales, supports searching bills and medicines.</li>
+    </ul>
+    <div class="section-title">Technologies Used</div>
+    <ul>
+      <li>Python 3 (main script and core logic)</li>
+      <li>MySQL (storage and transaction records via <code>mysql.connector</code>)</li>
+      <li>matplotlib (for inventory & sales graphs)</li>
+      <li>Runs on Windows (4GB RAM+) with Internet connection for package installs</li>
+    </ul>
+    <div class="section-title">Project Summary</div>
+    <p>
+      This project automates the day-to-day workflow of a medicine shop.
+      It minimizes errors, boosts efficiency, aids business analytics, and ensures accuracy in inventory and customer billing.
+    </p>
+    <div class="credit">
+      This project made by <b>VICKY KASHYAP</b>
+    </div>
+  </div>
+  <footer>
+    &copy; 2025 Vicky Ninja. Ninja-crafted digital pharmatech!
+  </footer>
+</body>
+</html>
